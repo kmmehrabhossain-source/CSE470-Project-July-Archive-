@@ -1,0 +1,15 @@
+# In your main July Archive/.gitignore file
+
+# Dependency directories
+node_modules/
+
+# Environment variables
+.env
+
+# Build directory
+build/
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
